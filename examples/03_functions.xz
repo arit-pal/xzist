@@ -1,0 +1,46 @@
+file main
+
+import [
+    std
+]
+
+// Simple function
+function add(a: int, b: int) -> (int) {
+    return a + b
+}
+
+// Function with multiple parameters
+function greet(name: string, times: int) {
+    for (int i = 0, i < times, i = i + 1) {
+        log("Hello, ")
+        log(name)
+        log("!\n")
+    }
+}
+
+// Function that returns a value
+function square(x: int) -> (int) {
+    return x * x
+}
+
+function main() {
+    // Call function
+    int result = add(5, 3)
+    log("5 + 3 = ")
+    log(result)
+    log("\n")
+    
+    // Call function with string
+    greet("world", 2)
+    
+    // Call function that returns value
+    int squared = square(4)
+    log("4 squared = ")
+    log(squared)
+    log("\n")
+    
+    // Function in expression
+    log("Sum of squares: ")
+    log(add(square(3), square(4)))
+    log("\n")
+}

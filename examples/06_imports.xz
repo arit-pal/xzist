@@ -1,0 +1,55 @@
+// This example demonstrates importing from project folders.
+// To run this example:
+// 1. Create a folder structure:
+//    examples/
+//      06_imports.xz
+//      utils/
+//        math.xz
+//        strings.xz
+//
+// 2. In utils/math.xz:
+//    file utils
+//    
+//    function add(a: int, b: int) -> (int) {
+//        return a + b
+//    }
+//    
+//    function multiply(a: int, b: int) -> (int) {
+//        return a * b
+//    }
+//
+// 3. In utils/strings.xz:
+//    file utils
+//    
+//    function repeat(s: string, n: int) {
+//        for (int i = 0, i < n, i = i + 1) {
+//            log(s)
+//        }
+//    }
+//
+// 4. Run: xz run (from examples/ directory)
+
+file main
+
+import [
+    std,
+    utils
+]
+
+function main() {
+    // Use functions from utils/math.xz
+    int sum = add(10, 20)
+    log("10 + 20 = ")
+    log(sum)
+    log("\n")
+    
+    int product = multiply(5, 6)
+    log("5 * 6 = ")
+    log(product)
+    log("\n")
+    
+    // Use functions from utils/strings.xz
+    log("Stars: ")
+    repeat("*", 5)
+    log("\n")
+}

@@ -1,0 +1,57 @@
+file main
+
+import [
+    std
+]
+
+function main() {
+    int x = 10
+    
+    // Simple if
+    if (x > 5) {
+        log("x is greater than 5\n")
+    }
+    
+    // if-else
+    if (x > 20) {
+        log("x is greater than 20\n")
+    } else {
+        log("x is not greater than 20\n")
+    }
+    
+    // if-else if-else
+    if (x > 20) {
+        log("x is greater than 20\n")
+    } else if (x > 15) {
+        log("x is greater than 15\n")
+    } else if (x > 10) {
+        log("x is greater than 10\n")
+    } else {
+        log("x is 10 or less\n")
+    }
+    
+    // Nested conditions
+    bool a = true
+    bool b = false
+    if (a) {
+        if (b) {
+            log("Both true\n")
+        } else {
+            log("Only a is true\n")
+        }
+    }
+    
+    // Complex conditions
+    int y = 15
+    if (x > 5 && y > 10) {
+        log("Both conditions true\n")
+    }
+    
+    if (x > 20 || y > 10) {
+        log("At least one condition true\n")
+    }
+    
+    if (!false) {
+        log("Not false is true\n")
+    }
+}

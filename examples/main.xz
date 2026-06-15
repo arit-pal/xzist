@@ -1,0 +1,76 @@
+file main
+
+import [
+    std
+]
+
+// Factorial using recursion
+function factorial(n: int) -> (int) {
+    if (n <= 1) {
+        return 1
+    }
+    return n * factorial(n - 1)
+}
+
+// Fibonacci using loop
+function fibonacci(n: int) -> (int) {
+    int a = 0
+    int b = 1
+    for (int i = 0, i < n, i = i + 1) {
+        int temp = b
+        b = a + b
+        a = temp
+    }
+    return a
+}
+
+// String concatenation helper
+function build_string(parts: int) {
+    string result = ""
+    for (int i = 0, i < parts, i = i + 1) {
+        result = result + "part"
+        if (i < parts - 1) {
+            result = result + " + "
+        }
+    }
+    log(result)
+}
+
+function main() {
+    // Factorial
+    log("Factorial of 5: ")
+    log(factorial(5))
+    log("\n")
+    
+    log("Factorial of 10: ")
+    log(factorial(10))
+    log("\n")
+    
+    // Fibonacci
+    log("Fibonacci(10): ")
+    log(fibonacci(10))
+    log("\n")
+    
+    // String building
+    log("Built string: ")
+    build_string(3)
+    log("\n")
+    
+    // Complex expressions
+    int x = 5
+    int y = 10
+    int z = 15
+    
+    log("Complex expression: ")
+    log((x + y) * z - x * y / z)
+    log("\n")
+    
+    // Boolean logic
+    bool a = true
+    bool b = false
+    bool c = true
+    
+    log("Boolean logic: ")
+    log(a && b || c && !b)
+    log("\n")
+}

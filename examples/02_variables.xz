@@ -1,0 +1,55 @@
+file main
+
+import [
+    std
+]
+
+function main() {
+    // Integer variables
+    int age = 25
+    log("Age: ")
+    log(age)
+    log("\n")
+    
+    // Float variables
+    float pi = 3.14
+    log("Pi: ")
+    log(pi)
+    log("\n")
+    
+    // String variables
+    string name = "xzist"
+    log("Language: ")
+    log(name)
+    log("\n")
+    
+    // Boolean variables
+    bool is_cool = true
+    log("Is cool: ")
+    log(is_cool)
+    log("\n")
+    
+    // Char variables
+    char letter = 'A'
+    log("First letter: ")
+    log(letter)
+    log("\n")
+    
+    // Expressions
+    int x = 10
+    int y = 20
+    int sum = x + y
+    log("Sum: ")
+    log(sum)
+    log("\n")
+    
+    int product = x * y
+    log("Product: ")
+    log(product)
+    log("\n")
+    
+    bool is_greater = x > y
+    log("x > y: ")
+    log(is_greater)
+    log("\n")
+}

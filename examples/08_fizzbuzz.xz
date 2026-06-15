@@ -1,0 +1,30 @@
+file main
+
+import [
+    std
+]
+
+// FizzBuzz: classic programming exercise
+function fizzbuzz(n: int) {
+    for (int i = 1, i <= n, i = i + 1) {
+        if (i % 15 == 0) {
+            log("FizzBuzz")
+        } else {
+            if (i % 3 == 0) {
+                log("Fizz")
+            } else {
+                if (i % 5 == 0) {
+                    log("Buzz")
+                } else {
+                    log(i)
+                }
+            }
+        }
+        log("\n")
+    }
+}
+
+function main() {
+    log("FizzBuzz 1-20:\n")
+    fizzbuzz(20)
+}
